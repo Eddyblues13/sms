@@ -13,7 +13,7 @@ class Message extends Model
         'sender_name',
         'message_body',
         'status',
-        'twilio_sid',
+        'termii_message_id',
     ];
 
     public function user(): BelongsTo
