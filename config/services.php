@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'brevo' => [
+        'key' => env('BREVO_API_KEY'),
+        'sender' => env('BREVO_SENDER_NAME', 'SMS'),
+    ],
+
 ];

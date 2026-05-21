@@ -38,7 +38,7 @@
                     <div class="form-group">
                         <label for="sender_name">Sender ID <span style="color: var(--gray-400); font-weight: normal;">(optional)</span></label>
                         <input type="text" id="sender_name" name="sender_name" class="form-control" placeholder="Leave empty to use auto number" value="{{ old('sender_name') }}" maxlength="11">
-                        <p class="form-hint">Leave empty to send from an auto-generated Termii number</p>
+                        <p class="form-hint">Leave empty to use the default Brevo sender</p>
                         @error('sender_name') <p class="form-error">{{ $message }}</p> @enderror
                     </div>
                 </div>

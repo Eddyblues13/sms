@@ -13,7 +13,7 @@ class Message extends Model
         'sender_name',
         'message_body',
         'status',
-        'termii_message_id',
+        'brevo_message_id',
     ];
 
     public function user(): BelongsTo
